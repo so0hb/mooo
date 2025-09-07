@@ -1,0 +1,81 @@
+{
+  "courses": [
+    {
+      "id": "course_1",
+      "title": "أساسيات البرمجة بلغة بايثون",
+      "description": "دورة شاملة لتعلم البرمجة من الصفر باستخدام لغة بايثون.",
+      "instructor": "أحمد علي",
+      "price": 99.99,
+      "videoUrl": "https://example.com/python-course.mp4",
+      "imageUrl": "https://example.com/python-course.jpg",
+      "category": "برمجة",
+      "students": ["user_1", "user_2"],
+      "schedule": [
+        {"date": "2025-09-10", "time": "18:00"},
+        {"date": "2025-09-17", "time": "18:00"}
+      ]
+    },
+    {
+      "id": "course_2",
+      "title": "تصميم واجهات المستخدم UI/UX",
+      "description": "تعلم أساسيات تصميم واجهات المستخدم وتجربة المستخدم.",
+      "instructor": "سارة محمد",
+      "price": 120.00,
+      "videoUrl": "https://example.com/uiux-course.mp4",
+      "imageUrl": "https://example.com/uiux-course.jpg",
+      "category": "تصميم",
+      "students": ["user_2"],
+      "schedule": [
+        {"date": "2025-09-12", "time": "20:00"}
+      ]
+    }
+  ],
+  "users": [
+    {
+      "id": "user_1",
+      "name": "محمد خالد",
+      "email": "mohamed.khaled@email.com",
+      "enrolledCourses": ["course_1"],
+      "completedCourses": [],
+      "wishlist": ["course_2"],
+      "tasks": [
+        {"title": "مشاهدة الدرس الأول", "status": "pending"}
+      ]
+    },
+    {
+      "id": "user_2",
+      "name": "ريم عبدالله",
+      "email": "reem.abdullah@email.com",
+      "enrolledCourses": ["course_1", "course_2"],
+      "completedCourses": ["course_1"],
+      "wishlist": [],
+      "tasks": [
+        {"title": "حل اختبار الوحدة الأولى", "status": "completed"}
+      ]
+    }
+  ],
+  "appointments": [
+    {
+      "id": "app_1",
+      "userId": "user_1",
+      "courseId": "course_1",
+      "instructor": "أحمد علي",
+      "date": "2025-09-15",
+      "time": "19:00"
+    }
+  ],
+  "notifications": [
+    {
+      "id": "notif_1",
+      "userId": "user_1",
+      "title": "تم تسجيلك في دورة أساسيات البرمجة!",
+      "body": "تهانينا! لقد تم تسجيلك بنجاح في الدورة."
+    },
+    {
+      "id": "notif_2",
+      "userId": "user_2",
+      "title": "موعد جديد لدورة تصميم واجهات المستخدم",
+      "body": "تم إضافة موعد جديد للدورة يوم 12 سبتمبر."
+    }
+  ]
+}

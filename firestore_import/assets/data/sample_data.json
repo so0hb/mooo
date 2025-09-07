@@ -1,0 +1,147 @@
+{
+  "users": {
+    "user1": {
+      "id": "user1",
+      "name": "أحمد محمد",
+      "email": "ahmed@example.com",
+      "phone": "+967771234567",
+      "photoUrl": "https://example.com/user1.jpg",
+      "role": "student",
+      "createdAt": "2025-01-15T10:30:00Z",
+      "lastLoginAt": "2025-09-03T14:20:00Z"
+    },
+    "user2": {
+      "id": "user2",
+      "name": "فاطمة علي",
+      "email": "fatima@example.com",
+      "phone": "+967777654321",
+      "photoUrl": "https://example.com/user2.jpg",
+      "role": "instructor",
+      "createdAt": "2025-02-20T09:15:00Z",
+      "lastLoginAt": "2025-09-03T12:45:00Z"
+    }
+  },
+  "courses": {
+    "course1": {
+      "id": "course1",
+      "title": "تطوير تطبيقات Flutter للمبتدئين",
+      "description": "دورة شاملة لتعلم تطوير التطبيقات باستخدام Flutter من الصفر حتى الاحتراف",
+      "instructorId": "user2",
+      "price": 150000,
+      "currency": "YER",
+      "duration": "30 يوم",
+      "level": "مبتدئ",
+      "language": "العربية",
+      "category": "البرمجة",
+      "thumbnail": "https://example.com/flutter-course.jpg",
+      "isPublished": true,
+      "createdAt": "2025-03-10T08:00:00Z",
+      "lessons": [
+        {
+          "id": "lesson1",
+          "title": "مقدمة إلى Flutter",
+          "description": "تعرف على أساسيات Flutter وأهم ميزاته",
+          "duration": "15:30",
+          "videoUrl": "https://example.com/flutter-intro.mp4",
+          "order": 1
+        },
+        {
+          "id": "lesson2",
+          "title": "إعداد بيئة العمل",
+          "description": "كيفية تثبيت وتكوين أدوات Flutter",
+          "duration": "22:15",
+          "videoUrl": "https://example.com/flutter-setup.mp4",
+          "order": 2
+        }
+      ]
+    },
+    "course2": {
+      "id": "course2",
+      "title": "تصميم واجهات المستخدم الحديثة",
+      "description": "تعلم تصميم واجهات مستخدم جذابة وسلسة باستخدام Flutter",
+      "instructorId": "user2",
+      "price": 120000,
+      "currency": "YER",
+      "duration": "25 يوم",
+      "level": "متوسط",
+      "language": "العربية",
+      "category": "التصميم",
+      "thumbnail": "https://example.com/ui-design.jpg",
+      "isPublished": true,
+      "createdAt": "2025-04-05T11:30:00Z",
+      "lessons": [
+        {
+          "id": "lesson3",
+          "title": "مبادئ تصميم الواجهات",
+          "description": "أهم المبادئ في تصميم واجهات المستخدم",
+          "duration": "18:45",
+          "videoUrl": "https://example.com/ui-principles.mp4",
+          "order": 1
+        }
+      ]
+    }
+  },
+  "enrollments": {
+    "enrollment1": {
+      "id": "enrollment1",
+      "userId": "user1",
+      "courseId": "course1",
+      "enrolledAt": "2025-05-15T14:20:00Z",
+      "progress": 0.6,
+      "completedLessons": ["lesson1"],
+      "lastAccessedAt": "2025-09-02T16:45:00Z"
+    }
+  },
+  "appointments": {
+    "appointment1": {
+      "id": "appointment1",
+      "userId": "user1",
+      "providerId": "user2",
+      "service": "استشارة برمجية",
+      "date": "2025-09-10T10:00:00Z",
+      "duration": 60,
+      "price": 5000,
+      "currency": "YER",
+      "status": "scheduled",
+      "notes": "استشارة حول تطوير تطبيق تجاري",
+      "createdAt": "2025-09-01T09:30:00Z"
+    }
+  },
+  "tasks": {
+    "task1": {
+      "id": "task1",
+      "userId": "user1",
+      "title": "مراجعة درس Flutter",
+      "description": "مراجعة الدرس الأول في دورة Flutter وإكمال التمارين",
+      "dueDate": "2025-09-05T23:59:59Z",
+      "priority": "high",
+      "status": "in_progress",
+      "createdAt": "2025-09-01T12:00:00Z",
+      "updatedAt": "2025-09-03T10:30:00Z"
+    },
+    "task2": {
+      "id": "task2",
+      "userId": "user1",
+      "title": "تحضير امتحان التصميم",
+      "description": "مراجعة المواد الخاصة بامتحان تصميم الواجهات",
+      "dueDate": "2025-09-12T23:59:59Z",
+      "priority": "medium",
+      "status": "pending",
+      "createdAt": "2025-08-28T15:45:00Z",
+      "updatedAt": "2025-08-28T15:45:00Z"
+    }
+  },
+  "service_providers": {
+    "provider1": {
+      "id": "user2",
+      "name": "فاطمة علي",
+      "specialty": "مطورة تطبيقات Flutter",
+      "rating": 4.8,
+      "reviewCount": 24,
+      "hourlyRate": 5000,
+      "currency": "YER",
+      "available": true,
+      "bio": "مطورة تطبيقات لديها خبرة 5 سنوات في Flutter وDart"
+    }
+  }
+}

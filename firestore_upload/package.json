@@ -1,0 +1,12 @@
+{
+  "name": "firestore-data-upload",
+  "version": "1.0.0",
+  "description": "A script to upload data to Firestore",
+  "main": "upload_firestore_data.js",
+  "scripts": {
+    "upload": "node upload_firestore_data.js"
+  },
+  "dependencies": {
+    "firebase-admin": "^12.0.0"
+  }
+}
