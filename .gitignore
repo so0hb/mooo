@@ -1,3 +1,5 @@
+# Ignore Google Cloud service account key
+service-account-key.json
 # Miscellaneous
 *.class
 *.log
